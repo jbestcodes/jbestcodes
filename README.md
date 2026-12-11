@@ -8,9 +8,10 @@ I trained as an English and Literature teacher, so I care a lot about whether th
 
 ## What I'm working on now
 
-November 2026
+December 2026
 
 - **Simpler versions of CAMs and ChurchPay at Wakandi Kenya.** CAMs is for running a SACCO (members, savings and loans), and ChurchPay is for church giving and records.
+- **Village Verdict, waiting on Reddit's review.** Rounds now run from start to finish on their own: each one ends with a result, then a new lobby opens. Joins and votes still count correctly when lots of people click at the same time. The code is [on GitHub](https://github.com/jbestcodes/village-verdict).
 - **CS50 at Harvard**, in progress.
 - **My portfolio**, [julieadul.pages.dev](https://julieadul.pages.dev): prerendered so search engines and AI assistants can read it, with an OpenAI chat assistant that answers questions about my work and passes contact requests to me.
 
